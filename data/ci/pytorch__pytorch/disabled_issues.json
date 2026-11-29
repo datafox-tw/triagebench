@@ -1,5 +1,77 @@
 [
   {
+    "issue_number": 207050,
+    "title": "DISABLED test_sdpa_broadcast_inputs_unbatched_kv_True_case_mask_LS_xpu (__main__.TestVmapBatchedGradientDeviceXPU)",
+    "test_name": "TestVmapBatchedGradientDeviceXPU.test_sdpa_broadcast_inputs_unbatched_kv_True_case_mask_LS_xpu",
+    "created_at": "2026-11-29T11:02:20Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46226280555,
+    "job_id": 141237080566,
+    "state": "open"
+  },
+  {
+    "issue_number": 207049,
+    "title": "DISABLED test_sdpa_broadcast_inputs_unbatched_kv_True_case_mask_B1LS_xpu (__main__.TestVmapBatchedGradientDeviceXPU)",
+    "test_name": "TestVmapBatchedGradientDeviceXPU.test_sdpa_broadcast_inputs_unbatched_kv_True_case_mask_B1LS_xpu",
+    "created_at": "2026-11-29T11:02:15Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46226280555,
+    "job_id": 141237080566,
+    "state": "open"
+  },
+  {
+    "issue_number": 207048,
+    "title": "DISABLED test_sdpa_broadcast_inputs_unbatched_kv_True_case_3d_gqa_xpu (__main__.TestVmapBatchedGradientDeviceXPU)",
+    "test_name": "TestVmapBatchedGradientDeviceXPU.test_sdpa_broadcast_inputs_unbatched_kv_True_case_3d_gqa_xpu",
+    "created_at": "2026-11-29T11:02:11Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46226280555,
+    "job_id": 141237080566,
+    "state": "open"
+  },
+  {
+    "issue_number": 207047,
+    "title": "DISABLED test_sdpa_broadcast_inputs_unbatched_kv_False_case_mask_LS_xpu (__main__.TestVmapBatchedGradientDeviceXPU)",
+    "test_name": "TestVmapBatchedGradientDeviceXPU.test_sdpa_broadcast_inputs_unbatched_kv_False_case_mask_LS_xpu",
+    "created_at": "2026-11-29T11:02:07Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46226280555,
+    "job_id": 141237080566,
+    "state": "open"
+  },
+  {
+    "issue_number": 207046,
+    "title": "DISABLED test_sdpa_broadcast_inputs_unbatched_kv_False_case_mask_B1LS_xpu (__main__.TestVmapBatchedGradientDeviceXPU)",
+    "test_name": "TestVmapBatchedGradientDeviceXPU.test_sdpa_broadcast_inputs_unbatched_kv_False_case_mask_B1LS_xpu",
+    "created_at": "2026-11-29T11:02:02Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46226280555,
+    "job_id": 141237080566,
+    "state": "open"
+  },
+  {
+    "issue_number": 207045,
+    "title": "DISABLED test_sdpa_broadcast_inputs_unbatched_kv_False_case_3d_gqa_xpu (__main__.TestVmapBatchedGradientDeviceXPU)",
+    "test_name": "TestVmapBatchedGradientDeviceXPU.test_sdpa_broadcast_inputs_unbatched_kv_False_case_3d_gqa_xpu",
+    "created_at": "2026-11-29T11:01:57Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46226280555,
+    "job_id": 141237080566,
+    "state": "open"
+  },
+  {
     "issue_number": 206915,
     "title": "DISABLED test_dtypes_vdot_xpu (__main__.TestCommonXPU)",
     "test_name": "TestCommonXPU.test_dtypes_vdot_xpu",
@@ -1156,7 +1228,7 @@
     ],
     "run_id": 42138456743,
     "job_id": 127641582686,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 203759,
@@ -7157,78 +7229,6 @@
     "title": "DISABLED test_index_cuda_with_cpu_int32_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
     "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_int32_propagate_real_tensors",
     "created_at": "2026-06-24T07:56:22Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188010,
-    "title": "DISABLED test_index_cuda_with_cpu_int16_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
-    "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_int16_propagate_real_tensors",
-    "created_at": "2026-06-24T01:22:59Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 187942,
-    "title": "DISABLED test_index_cuda_with_cpu_float8_e5m2fnuz_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
-    "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_float8_e5m2fnuz_propagate_real_tensors",
-    "created_at": "2026-06-23T13:32:09Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 187895,
-    "title": "DISABLED test_index_cuda_with_cpu_float8_e5m2_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
-    "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_float8_e5m2_propagate_real_tensors",
-    "created_at": "2026-06-23T01:28:58Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 187867,
-    "title": "DISABLED test_index_cuda_with_cpu_float8_e4m3fnuz_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
-    "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_float8_e4m3fnuz_propagate_real_tensors",
-    "created_at": "2026-06-22T19:50:36Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 187866,
-    "title": "DISABLED test_pre_dispatch_export_invoke_quant_packed_simple_cpu_float32 (__main__.TestHOPCPU)",
-    "test_name": "TestHOPCPU.test_pre_dispatch_export_invoke_quant_packed_simple_cpu_float32",
-    "created_at": "2026-06-22T19:50:33Z",
-    "platforms": [
-      "linux"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 187836,
-    "title": "DISABLED test_index_cuda_with_cpu_float8_e4m3fn_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
-    "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_float8_e4m3fn_propagate_real_tensors",
-    "created_at": "2026-06-22T14:32:57Z",
     "platforms": [
       "rocm"
     ],
