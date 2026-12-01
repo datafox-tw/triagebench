@@ -1,5 +1,30 @@
 [
   {
+    "issue_number": 207274,
+    "title": "DISABLED test_profiler_experimental_tree (__main__.TestProfilerTreeXPU)",
+    "test_name": "TestProfilerTreeXPU.test_profiler_experimental_tree",
+    "created_at": "2026-12-01T12:18:35Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46579191125,
+    "job_id": 142418160407,
+    "state": "open"
+  },
+  {
+    "issue_number": 207212,
+    "title": "DISABLED test_bucketization_int32_overflow_mps (__main__.TestReductionsDeviceMPS)",
+    "test_name": "TestReductionsDeviceMPS.test_bucketization_int32_overflow_mps",
+    "created_at": "2026-12-01T01:09:04Z",
+    "platforms": [
+      "mac",
+      "macos"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 207050,
     "title": "DISABLED test_sdpa_broadcast_inputs_unbatched_kv_True_case_mask_LS_xpu (__main__.TestVmapBatchedGradientDeviceXPU)",
     "test_name": "TestVmapBatchedGradientDeviceXPU.test_sdpa_broadcast_inputs_unbatched_kv_True_case_mask_LS_xpu",
@@ -79,8 +104,8 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 45968623055,
-    "job_id": 140414261998,
+    "run_id": 46579191125,
+    "job_id": 142418160411,
     "state": "open"
   },
   {
@@ -91,8 +116,8 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 45968623055,
-    "job_id": 140414261998,
+    "run_id": 46579191125,
+    "job_id": 142418160742,
     "state": "open"
   },
   {
@@ -103,8 +128,8 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 45968623055,
-    "job_id": 140414261998,
+    "run_id": 46579191125,
+    "job_id": 142418160363,
     "state": "open"
   },
   {
@@ -358,7 +383,7 @@
     ],
     "run_id": 44410731286,
     "job_id": 135183630303,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205591,
@@ -4902,7 +4927,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 195166,
@@ -5276,7 +5301,7 @@
     ],
     "run_id": 31476376249,
     "job_id": 93736358680,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 192994,
@@ -7204,31 +7229,6 @@
     "title": "DISABLED test_index_cuda_with_cpu_int64_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
     "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_int64_propagate_real_tensors",
     "created_at": "2026-06-25T01:27:41Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188041,
-    "title": "DISABLED test_jacfwd_randomness (__main__.FuncTorchHigherOrderOpTestsWithCompiledAutograd)",
-    "test_name": "FuncTorchHigherOrderOpTestsWithCompiledAutograd.test_jacfwd_randomness",
-    "created_at": "2026-06-24T07:56:25Z",
-    "platforms": [
-      "rocm",
-      "linux"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188040,
-    "title": "DISABLED test_index_cuda_with_cpu_int32_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
-    "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_int32_propagate_real_tensors",
-    "created_at": "2026-06-24T07:56:22Z",
     "platforms": [
       "rocm"
     ],
