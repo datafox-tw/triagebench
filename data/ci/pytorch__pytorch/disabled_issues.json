@@ -1,5 +1,101 @@
 [
   {
+    "issue_number": 207594,
+    "title": "DISABLED test_job_with_settings_and_mask_survives_the_pipe (__main__.TunableOpRealWorkerTest)",
+    "test_name": "TunableOpRealWorkerTest.test_job_with_settings_and_mask_survives_the_pipe",
+    "created_at": "2026-12-02T18:30:41Z",
+    "platforms": [
+      "mac"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 207593,
+    "title": "DISABLED test_job_raised_exception_through_the_real_pipe_is_an_error (__main__.TunableOpRealWorkerTest)",
+    "test_name": "TunableOpRealWorkerTest.test_job_raised_exception_through_the_real_pipe_is_an_error",
+    "created_at": "2026-12-02T18:30:38Z",
+    "platforms": [
+      "mac"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 207592,
+    "title": "DISABLED test_hang_then_next_submission_succeeds (__main__.TunableOpRealWorkerTest)",
+    "test_name": "TunableOpRealWorkerTest.test_hang_then_next_submission_succeeds",
+    "created_at": "2026-12-02T18:30:36Z",
+    "platforms": [
+      "mac"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 207591,
+    "title": "DISABLED test_crash_then_next_submission_succeeds (__main__.TunableOpRealWorkerTest)",
+    "test_name": "TunableOpRealWorkerTest.test_crash_then_next_submission_succeeds",
+    "created_at": "2026-12-02T18:29:13Z",
+    "platforms": [
+      "mac"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 207493,
+    "title": "DISABLED test_persistent_tma_mm_row_reduction_epilogue_fusion (__main__.TestBlackwellTMALoadFusion)",
+    "test_name": "TestBlackwellTMALoadFusion.test_persistent_tma_mm_row_reduction_epilogue_fusion",
+    "created_at": "2026-12-02T11:02:57Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46833584630,
+    "job_id": 143306848166,
+    "state": "open"
+  },
+  {
+    "issue_number": 207492,
+    "title": "DISABLED test_host_tma_keeps_dynamic_epilogue_access_in_kernel (__main__.TestMaxAutotuneBlackwell)",
+    "test_name": "TestMaxAutotuneBlackwell.test_host_tma_keeps_dynamic_epilogue_access_in_kernel",
+    "created_at": "2026-12-02T11:02:52Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 46833584630,
+    "job_id": 143306848166,
+    "state": "open"
+  },
+  {
+    "issue_number": 207437,
+    "title": "DISABLED test_module_dispatch_serves_a_call_the_guard_tree_accepts (__main__.TestAOTCompile)",
+    "test_name": "TestAOTCompile.test_module_dispatch_serves_a_call_the_guard_tree_accepts",
+    "created_at": "2026-12-02T06:59:26Z",
+    "platforms": [
+      "linux"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 207436,
+    "title": "DISABLED test_sdpa_export_repeat_interleave_unbacked_head_dim_cpu (__main__.TestSDPAGenericCPU)",
+    "test_name": "TestSDPAGenericCPU.test_sdpa_export_repeat_interleave_unbacked_head_dim_cpu",
+    "created_at": "2026-12-02T06:59:23Z",
+    "platforms": [
+      "dynamo"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 207274,
     "title": "DISABLED test_profiler_experimental_tree (__main__.TestProfilerTreeXPU)",
     "test_name": "TestProfilerTreeXPU.test_profiler_experimental_tree",
@@ -106,7 +202,7 @@
     ],
     "run_id": 46579191125,
     "job_id": 142418160411,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206914,
@@ -118,7 +214,7 @@
     ],
     "run_id": 46579191125,
     "job_id": 142418160742,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206913,
@@ -130,7 +226,7 @@
     ],
     "run_id": 46579191125,
     "job_id": 142418160363,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206912,
@@ -5169,7 +5265,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 194155,
@@ -7138,102 +7234,6 @@
     ],
     "run_id": 28343107704,
     "job_id": 83962993473,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188391,
-    "title": "DISABLED test_compare_cpu_linalg_matrix_sqrth_xpu_float32 (__main__.TestCommonXPU)",
-    "test_name": "TestCommonXPU.test_compare_cpu_linalg_matrix_sqrth_xpu_float32",
-    "created_at": "2026-06-29T06:48:32Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28343107704,
-    "job_id": 83962993466,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188239,
-    "title": "DISABLED test_comprehensive_linalg_polar_xpu_float32 (__main__.TestInductorOpInfoXPU)",
-    "test_name": "TestInductorOpInfoXPU.test_comprehensive_linalg_polar_xpu_float32",
-    "created_at": "2026-06-26T02:18:17Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188238,
-    "title": "DISABLED test_comprehensive_linalg_polar_xpu_float64 (__main__.TestInductorOpInfoXPU)",
-    "test_name": "TestInductorOpInfoXPU.test_comprehensive_linalg_polar_xpu_float64",
-    "created_at": "2026-06-26T02:18:03Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188234,
-    "title": "DISABLED test_del_attr_multi_stream_sync_dealloc (__main__.TestStreams)",
-    "test_name": "TestStreams.test_del_attr_multi_stream_sync_dealloc",
-    "created_at": "2026-06-26T01:30:00Z",
-    "platforms": [
-      "linux"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188144,
-    "title": "DISABLED test_custom_op_dce_dynamic_shapes_cuda (__main__.DynamicShapesCodegenGPUTests)",
-    "test_name": "DynamicShapesCodegenGPUTests.test_custom_op_dce_dynamic_shapes_cuda",
-    "created_at": "2026-06-25T07:55:14Z",
-    "platforms": [
-      "linux"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188135,
-    "title": "DISABLED test_compare_cpu_linalg_polar_xpu_float32 (__main__.TestCommonXPU)",
-    "test_name": "TestCommonXPU.test_compare_cpu_linalg_polar_xpu_float32",
-    "created_at": "2026-06-25T06:01:16Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188131,
-    "title": "DISABLED test_fallback_kernel_with_symexpr_output_xpu (__main__.AOTInductorTestABICompatibleGpu)",
-    "test_name": "AOTInductorTestABICompatibleGpu.test_fallback_kernel_with_symexpr_output_xpu",
-    "created_at": "2026-06-25T03:39:27Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28117014071,
-    "job_id": 83267665305,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188123,
-    "title": "DISABLED test_index_cuda_with_cpu_int64_propagate_real_tensors (__main__.PropagateRealTensorsFakeTensorTest)",
-    "test_name": "PropagateRealTensorsFakeTensorTest.test_index_cuda_with_cpu_int64_propagate_real_tensors",
-    "created_at": "2026-06-25T01:27:41Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
     "state": "closed"
   }
 ]
