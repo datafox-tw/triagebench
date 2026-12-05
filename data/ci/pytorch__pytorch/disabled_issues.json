@@ -1,5 +1,91 @@
 [
   {
+    "issue_number": 208137,
+    "title": "DISABLED test_sigmoid_backward_reduced_precision_xpu_float16 (__main__.TestUnaryUfuncsXPU)",
+    "test_name": "TestUnaryUfuncsXPU.test_sigmoid_backward_reduced_precision_xpu_float16",
+    "created_at": "2026-12-04T17:12:39Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 47284765593,
+    "job_id": 144888159871,
+    "state": "closed"
+  },
+  {
+    "issue_number": 208136,
+    "title": "DISABLED test_sigmoid_backward_reduced_precision_xpu_bfloat16 (__main__.TestUnaryUfuncsXPU)",
+    "test_name": "TestUnaryUfuncsXPU.test_sigmoid_backward_reduced_precision_xpu_bfloat16",
+    "created_at": "2026-12-04T17:12:35Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 47284765593,
+    "job_id": 144888159871,
+    "state": "closed"
+  },
+  {
+    "issue_number": 208135,
+    "title": "DISABLED test_fused_cpu_matches_device_Adam_xpu_float16 (__main__.TestOptimRenewedXPU)",
+    "test_name": "TestOptimRenewedXPU.test_fused_cpu_matches_device_Adam_xpu_float16",
+    "created_at": "2026-12-04T17:12:31Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 47284765593,
+    "job_id": 144888159871,
+    "state": "closed"
+  },
+  {
+    "issue_number": 207906,
+    "title": "DISABLED test_fully_shard_force_sum_reduce_scatter (__main__.TestFullyShardForceSumReduction)",
+    "test_name": "TestFullyShardForceSumReduction.test_fully_shard_force_sum_reduce_scatter",
+    "created_at": "2026-12-04T12:43:33Z",
+    "platforms": [
+      "rocm"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "closed"
+  },
+  {
+    "issue_number": 207905,
+    "title": "DISABLED test_innermost_scope_wins (__main__.TestHostMemPool)",
+    "test_name": "TestHostMemPool.test_innermost_scope_wins",
+    "created_at": "2026-12-04T12:43:31Z",
+    "platforms": [
+      "linux"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 207840,
+    "title": "DISABLED test_mxfp8_nvfp4_scaled_grouped_mm_2d_2d_G_1_M_2048_N_8192_K_16640_format_mxfp8_use_out_True_mps (__main__.TestFP8MatmulDeviceMPS)",
+    "test_name": "TestFP8MatmulDeviceMPS.test_mxfp8_nvfp4_scaled_grouped_mm_2d_2d_G_1_M_2048_N_8192_K_16640_format_mxfp8_use_out_True_mps",
+    "created_at": "2026-12-04T01:20:27Z",
+    "platforms": [
+      "mac",
+      "macos"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 207729,
+    "title": "DISABLED test_no_match_message_when_a_guard_answers_inconsistently (__main__.TestAOTCompile)",
+    "test_name": "TestAOTCompile.test_no_match_message_when_a_guard_answers_inconsistently",
+    "created_at": "2026-12-03T07:00:15Z",
+    "platforms": [
+      "asan",
+      "linux"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 207594,
     "title": "DISABLED test_job_with_settings_and_mask_survives_the_pipe (__main__.TunableOpRealWorkerTest)",
     "test_name": "TunableOpRealWorkerTest.test_job_with_settings_and_mask_survives_the_pipe",
@@ -130,7 +216,7 @@
     ],
     "run_id": 46226280555,
     "job_id": 141237080566,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207049,
@@ -142,7 +228,7 @@
     ],
     "run_id": 46226280555,
     "job_id": 141237080566,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207048,
@@ -154,7 +240,7 @@
     ],
     "run_id": 46226280555,
     "job_id": 141237080566,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207047,
@@ -166,7 +252,7 @@
     ],
     "run_id": 46226280555,
     "job_id": 141237080566,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207046,
@@ -178,7 +264,7 @@
     ],
     "run_id": 46226280555,
     "job_id": 141237080566,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207045,
@@ -190,7 +276,7 @@
     ],
     "run_id": 46226280555,
     "job_id": 141237080566,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206915,
@@ -238,7 +324,7 @@
     ],
     "run_id": 45968623055,
     "job_id": 140414261952,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206860,
@@ -250,7 +336,7 @@
     ],
     "run_id": 45913251182,
     "job_id": 140234206052,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206807,
@@ -262,7 +348,7 @@
     ],
     "run_id": 45791483001,
     "job_id": 139822394912,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206806,
@@ -274,7 +360,7 @@
     ],
     "run_id": 45791483001,
     "job_id": 139822394902,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206729,
@@ -286,7 +372,7 @@
     ],
     "run_id": 45712429532,
     "job_id": 139561328719,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206623,
@@ -323,7 +409,7 @@
     ],
     "run_id": 45441497982,
     "job_id": 138628572098,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206263,
@@ -335,7 +421,7 @@
     ],
     "run_id": 45141730734,
     "job_id": 137590760369,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206176,
@@ -347,7 +433,7 @@
     ],
     "run_id": 45077197622,
     "job_id": 137386043207,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206152,
@@ -359,7 +445,7 @@
     ],
     "run_id": 45046045131,
     "job_id": 137286993191,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206088,
@@ -371,7 +457,7 @@
     ],
     "run_id": 44986526752,
     "job_id": 137107208628,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205805,
@@ -491,7 +577,7 @@
     ],
     "run_id": 44270265034,
     "job_id": 134696892392,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205590,
@@ -673,7 +759,7 @@
     ],
     "run_id": 44091928631,
     "job_id": 134080472146,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205323,
@@ -721,7 +807,7 @@
     ],
     "run_id": 45791483001,
     "job_id": 139822394836,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205266,
@@ -733,7 +819,7 @@
     ],
     "run_id": 44019910486,
     "job_id": 133834340892,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205265,
@@ -769,7 +855,7 @@
     ],
     "run_id": 43650160526,
     "job_id": 132623268225,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205205,
@@ -938,7 +1024,7 @@
     ],
     "run_id": 43546051768,
     "job_id": 132304825728,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204911,
@@ -1217,7 +1303,7 @@
     ],
     "run_id": 43580049956,
     "job_id": 132405529036,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 203873,
@@ -1301,7 +1387,7 @@
     ],
     "run_id": 45579611469,
     "job_id": 139096677263,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 203836,
@@ -1337,7 +1423,7 @@
     ],
     "run_id": 43580049956,
     "job_id": 132405528839,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 203787,
@@ -1597,7 +1683,7 @@
     ],
     "run_id": 44019910486,
     "job_id": 133834340856,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 202889,
@@ -1609,7 +1695,7 @@
     ],
     "run_id": 44031582432,
     "job_id": 133875181339,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 202877,
@@ -1846,7 +1932,7 @@
     ],
     "run_id": 43650160526,
     "job_id": 132623268163,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 202393,
@@ -1894,7 +1980,7 @@
     ],
     "run_id": 43604352770,
     "job_id": 132482433820,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 201996,
@@ -1966,7 +2052,7 @@
     ],
     "run_id": 40102459449,
     "job_id": 120904203230,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 201990,
@@ -2039,7 +2125,7 @@
     ],
     "run_id": 44395183486,
     "job_id": 135135978099,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 201711,
@@ -2294,7 +2380,7 @@
     ],
     "run_id": 44038208514,
     "job_id": 133897294192,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 200422,
@@ -2318,7 +2404,7 @@
     ],
     "run_id": 44019910486,
     "job_id": 133834340867,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 200403,
@@ -2661,7 +2747,7 @@
     ],
     "run_id": 43911637086,
     "job_id": 133473151991,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 199702,
@@ -3491,7 +3577,7 @@
     ],
     "run_id": 36218935159,
     "job_id": 108343930554,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198713,
@@ -3515,7 +3601,7 @@
     ],
     "run_id": 43551254785,
     "job_id": 132321293774,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198709,
@@ -3759,7 +3845,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198151,
@@ -3775,7 +3861,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198150,
@@ -3791,7 +3877,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198149,
@@ -3807,7 +3893,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198148,
@@ -3839,7 +3925,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198146,
@@ -3855,7 +3941,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198145,
@@ -3871,7 +3957,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198144,
@@ -3887,7 +3973,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198143,
@@ -3903,7 +3989,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 198142,
@@ -4652,7 +4738,7 @@
     ],
     "run_id": 43546051768,
     "job_id": 132304825765,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 195875,
@@ -5216,7 +5302,7 @@
     ],
     "run_id": 44233196522,
     "job_id": 134571837323,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 194554,
@@ -5592,7 +5678,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 191702,
@@ -7144,96 +7230,5 @@
     "run_id": null,
     "job_id": null,
     "state": "open"
-  },
-  {
-    "issue_number": 188674,
-    "title": "DISABLED test_workspace_runtime_integration (__main__.TestNVUniversalGemmEpilogueFusion)",
-    "test_name": "TestNVUniversalGemmEpilogueFusion.test_workspace_runtime_integration",
-    "created_at": "2026-07-01T15:15:55Z",
-    "platforms": [
-      "<fill this in or delete. Valid labels are: asan",
-      "linux",
-      "mac",
-      "macos",
-      "rocm",
-      "win",
-      "windows.>"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188668,
-    "title": "DISABLED test_extern_kernel_benchmark_valid_timing (__main__.TestExternKernelCaller)",
-    "test_name": "TestExternKernelCaller.test_extern_kernel_benchmark_valid_timing",
-    "created_at": "2026-07-01T13:32:53Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188628,
-    "title": "DISABLED test_rank0_broadcast_meta_device_init (__main__.TestFullyShardMetaDeviceInit)",
-    "test_name": "TestFullyShardMetaDeviceInit.test_rank0_broadcast_meta_device_init",
-    "created_at": "2026-07-01T01:33:01Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188627,
-    "title": "DISABLED test_control_deps_passthrough_creates_ordering_barrier (__main__.TestControlDeps)",
-    "test_name": "TestControlDeps.test_control_deps_passthrough_creates_ordering_barrier",
-    "created_at": "2026-07-01T01:32:58Z",
-    "platforms": [
-      "linux",
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188513,
-    "title": "DISABLED test_bidirectional_stream_sync (__main__.TestUserStreamCompile)",
-    "test_name": "TestUserStreamCompile.test_bidirectional_stream_sync",
-    "created_at": "2026-06-30T01:26:07Z",
-    "platforms": [
-      "linux"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188393,
-    "title": "DISABLED test_comprehensive_linalg_matrix_sqrth_xpu_float32 (__main__.TestInductorOpInfoXPU)",
-    "test_name": "TestInductorOpInfoXPU.test_comprehensive_linalg_matrix_sqrth_xpu_float32",
-    "created_at": "2026-06-29T06:53:53Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28343107704,
-    "job_id": 83962993469,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188392,
-    "title": "DISABLED test_comprehensive_linalg_matrix_sqrth_xpu_float64 (__main__.TestInductorOpInfoXPU)",
-    "test_name": "TestInductorOpInfoXPU.test_comprehensive_linalg_matrix_sqrth_xpu_float64",
-    "created_at": "2026-06-29T06:51:38Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28343107704,
-    "job_id": 83962993473,
-    "state": "closed"
   }
 ]
