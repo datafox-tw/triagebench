@@ -9,7 +9,7 @@
     ],
     "run_id": 47284765593,
     "job_id": 144888159871,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 208136,
@@ -21,7 +21,7 @@
     ],
     "run_id": 47284765593,
     "job_id": 144888159871,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 208135,
@@ -33,7 +33,7 @@
     ],
     "run_id": 47284765593,
     "job_id": 144888159871,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 207906,
@@ -204,7 +204,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207050,
@@ -336,7 +336,7 @@
     ],
     "run_id": 45913251182,
     "job_id": 140234206052,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 206807,
@@ -348,7 +348,7 @@
     ],
     "run_id": 45791483001,
     "job_id": 139822394912,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 206806,
@@ -360,7 +360,7 @@
     ],
     "run_id": 45791483001,
     "job_id": 139822394902,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 206729,
@@ -372,7 +372,7 @@
     ],
     "run_id": 45712429532,
     "job_id": 139561328719,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 206623,
@@ -421,7 +421,7 @@
     ],
     "run_id": 45141730734,
     "job_id": 137590760369,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 206176,
@@ -433,7 +433,7 @@
     ],
     "run_id": 45077197622,
     "job_id": 137386043207,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 206152,
@@ -445,7 +445,7 @@
     ],
     "run_id": 45046045131,
     "job_id": 137286993191,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 206088,
@@ -455,9 +455,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 44986526752,
-    "job_id": 137107208628,
-    "state": "closed"
+    "run_id": 47765526309,
+    "job_id": 146461369343,
+    "state": "open"
   },
   {
     "issue_number": 205805,
@@ -698,7 +698,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205424,
@@ -819,7 +819,7 @@
     ],
     "run_id": 44019910486,
     "job_id": 133834340892,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 205265,
@@ -855,7 +855,7 @@
     ],
     "run_id": 43650160526,
     "job_id": 132623268225,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 205205,
@@ -1134,7 +1134,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204369,
@@ -1194,7 +1194,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204240,
@@ -1254,7 +1254,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204184,
@@ -1387,7 +1387,7 @@
     ],
     "run_id": 45579611469,
     "job_id": 139096677263,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 203836,
@@ -3577,7 +3577,7 @@
     ],
     "run_id": 36218935159,
     "job_id": 108343930554,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 198713,
@@ -3589,7 +3589,7 @@
     ],
     "run_id": 36218935159,
     "job_id": 108343930554,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 198712,
@@ -3601,7 +3601,7 @@
     ],
     "run_id": 43551254785,
     "job_id": 132321293774,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 198709,
@@ -4738,7 +4738,7 @@
     ],
     "run_id": 43546051768,
     "job_id": 132304825765,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 195875,
