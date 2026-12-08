@@ -1,5 +1,67 @@
 [
   {
+    "issue_number": 208585,
+    "title": "DISABLED test_activation_backward_reduced_precision_op_sigmoid_xpu_float16 (__main__.TestUnaryUfuncsXPU)",
+    "test_name": "TestUnaryUfuncsXPU.test_activation_backward_reduced_precision_op_sigmoid_xpu_float16",
+    "created_at": "2026-12-08T13:32:44Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 48002677194,
+    "job_id": 147271055966,
+    "state": "open"
+  },
+  {
+    "issue_number": 208584,
+    "title": "DISABLED test_activation_backward_reduced_precision_op_sigmoid_xpu_bfloat16 (__main__.TestUnaryUfuncsXPU)",
+    "test_name": "TestUnaryUfuncsXPU.test_activation_backward_reduced_precision_op_sigmoid_xpu_bfloat16",
+    "created_at": "2026-12-08T13:32:40Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 48002677194,
+    "job_id": 147271055966,
+    "state": "open"
+  },
+  {
+    "issue_number": 208551,
+    "title": "DISABLED test_async_autotuner_cache_same_inputs (__main__.TestMaxAutotuneAsyncPipelined)",
+    "test_name": "TestMaxAutotuneAsyncPipelined.test_async_autotuner_cache_same_inputs",
+    "created_at": "2026-12-08T06:46:26Z",
+    "platforms": [
+      "rocm"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 208550,
+    "title": "DISABLED test__int8_mm_large_m_mps (__main__.TestGroupedMMMPS)",
+    "test_name": "TestGroupedMMMPS.test__int8_mm_large_m_mps",
+    "created_at": "2026-12-08T06:46:23Z",
+    "platforms": [
+      "mac",
+      "macos"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 208549,
+    "title": "DISABLED test_noncontiguous_samples_nn_functional_linear_cross_entropy_chunked_none_mps_float32 (__main__.TestCommonMPS)",
+    "test_name": "TestCommonMPS.test_noncontiguous_samples_nn_functional_linear_cross_entropy_chunked_none_mps_float32",
+    "created_at": "2026-12-08T06:46:20Z",
+    "platforms": [
+      "mac",
+      "macos"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 208137,
     "title": "DISABLED test_sigmoid_backward_reduced_precision_xpu_float16 (__main__.TestUnaryUfuncsXPU)",
     "test_name": "TestUnaryUfuncsXPU.test_sigmoid_backward_reduced_precision_xpu_float16",
@@ -143,7 +205,7 @@
     ],
     "run_id": 46833584630,
     "job_id": 143306848166,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207492,
@@ -189,8 +251,8 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 46579191125,
-    "job_id": 142418160407,
+    "run_id": 48002677194,
+    "job_id": 147271055960,
     "state": "open"
   },
   {
@@ -553,7 +615,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205617,
@@ -693,12 +755,11 @@
     "test_name": "TestStreamsCUDA.test_event_record_after_input_mutation_non_escaping_generator_finally_cuda",
     "created_at": "2026-11-18T06:44:31Z",
     "platforms": [
-      "linux",
-      "rocm"
+      "linux"
     ],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 205424,
@@ -917,7 +978,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205106,
@@ -1130,11 +1191,12 @@
     "test_name": "TestStreamsCUDA.test_event_record_after_input_mutation_non_escaping_removed_from_container_container_set_cuda",
     "created_at": "2026-11-11T18:41:36Z",
     "platforms": [
-      "linux"
+      "linux",
+      "rocm"
     ],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 204369,
@@ -1250,11 +1312,11 @@
     "test_name": "TestStreamsCUDA.test_event_record_after_input_mutation_non_escaping_no_error_via_stream_record_event_False_cuda",
     "created_at": "2026-11-10T06:42:57Z",
     "platforms": [
-      "linux"
+      "rocm"
     ],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 204184,
@@ -1267,7 +1329,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 203977,
@@ -4469,7 +4531,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 196650,
@@ -4628,7 +4690,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 196392,
@@ -5194,7 +5256,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 194899,
@@ -5206,7 +5268,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 194896,
@@ -7172,63 +7234,5 @@
     "run_id": null,
     "job_id": null,
     "state": "closed"
-  },
-  {
-    "issue_number": 188683,
-    "title": "DISABLED test_cudnn_not_mutate_stride_cuda (__main__.TestConvolutionNNCUDACUDA)",
-    "test_name": "TestConvolutionNNCUDACUDA.test_cudnn_not_mutate_stride_cuda",
-    "created_at": "2026-07-01T16:01:02Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188678,
-    "title": "DISABLED test_redispatch_nn_functional_conv_transpose3d_cuda_float16 (__main__.TestTorchFunctionRedispatchOpsCUDA)",
-    "test_name": "TestTorchFunctionRedispatchOpsCUDA.test_redispatch_nn_functional_conv_transpose3d_cuda_float16",
-    "created_at": "2026-07-01T15:21:39Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188677,
-    "title": "DISABLED test_graph_partition_view_fallback (__main__.CudaGraphTreeTests)",
-    "test_name": "CudaGraphTreeTests.test_graph_partition_view_fallback",
-    "created_at": "2026-07-01T15:21:04Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188676,
-    "title": "DISABLED test_float8_e4m3fn_uint8_decode_codegen_cuda (__main__.TestFP8TypesCUDA)",
-    "test_name": "TestFP8TypesCUDA.test_float8_e4m3fn_uint8_decode_codegen_cuda",
-    "created_at": "2026-07-01T15:20:48Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188675,
-    "title": "DISABLED test_main_loop_scaling_shape2_use_fast_accum_True_scaling_block_sizes2_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape2_use_fast_accum_True_scaling_block_sizes2_cuda",
-    "created_at": "2026-07-01T15:19:57Z",
-    "platforms": [
-      "<fill this in or delete. Valid labels are: asan",
-      "linux",
-      "mac",
-      "macos",
-      "rocm",
-      "win",
-      "windows.>"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
   }
 ]
