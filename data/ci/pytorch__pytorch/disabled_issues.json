@@ -1,5 +1,53 @@
 [
   {
+    "issue_number": 209043,
+    "title": "DISABLED test_split_reduction_with_int64_size_xpu (__main__.GPUTests)",
+    "test_name": "GPUTests.test_split_reduction_with_int64_size_xpu",
+    "created_at": "2026-12-10T16:01:17Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 48508605535,
+    "job_id": 149034535140,
+    "state": "open"
+  },
+  {
+    "issue_number": 208992,
+    "title": "DISABLED test_loader_thread_during_global_capture (__main__.TestHostMemPool)",
+    "test_name": "TestHostMemPool.test_loader_thread_during_global_capture",
+    "created_at": "2026-12-10T06:54:50Z",
+    "platforms": [
+      "linux"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 208991,
+    "title": "DISABLED test_aot_compile_with_user_stream (__main__.TestAOTCompile)",
+    "test_name": "TestAOTCompile.test_aot_compile_with_user_stream",
+    "created_at": "2026-12-10T06:54:47Z",
+    "platforms": [
+      "rocm"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 208681,
+    "title": "DISABLED test_vjpvjp_linalg_householder_product_cuda_float32 (__main__.TestOperatorsDeviceCUDA)",
+    "test_name": "TestOperatorsDeviceCUDA.test_vjpvjp_linalg_householder_product_cuda_float32",
+    "created_at": "2026-12-09T00:51:56Z",
+    "platforms": [
+      "rocm"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 208585,
     "title": "DISABLED test_activation_backward_reduced_precision_op_sigmoid_xpu_float16 (__main__.TestUnaryUfuncsXPU)",
     "test_name": "TestUnaryUfuncsXPU.test_activation_backward_reduced_precision_op_sigmoid_xpu_float16",
@@ -132,7 +180,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207729,
@@ -398,7 +446,7 @@
     ],
     "run_id": 45913251182,
     "job_id": 140234206052,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206807,
@@ -410,7 +458,7 @@
     ],
     "run_id": 45791483001,
     "job_id": 139822394912,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206806,
@@ -1073,7 +1121,7 @@
     ],
     "run_id": 43546051768,
     "job_id": 132304825736,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204912,
@@ -2440,9 +2488,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 44038208514,
-    "job_id": 133897294192,
-    "state": "closed"
+    "run_id": 48408706080,
+    "job_id": 148713148791,
+    "state": "open"
   },
   {
     "issue_number": 200422,
@@ -4800,7 +4848,7 @@
     ],
     "run_id": 43546051768,
     "job_id": 132304825765,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 195875,
@@ -5413,7 +5461,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 194155,
@@ -5740,7 +5788,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 191702,
@@ -7190,46 +7238,6 @@
     "title": "DISABLED test_mkldnn_rnn_backward_gru_bias_shape (__main__.TestMetaKernelRegistrations)",
     "test_name": "TestMetaKernelRegistrations.test_mkldnn_rnn_backward_gru_bias_shape",
     "created_at": "2026-07-01T16:13:15Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188688,
-    "title": "DISABLED test_backend_simple (__main__.PrivateUse1BackendTest)",
-    "test_name": "PrivateUse1BackendTest.test_backend_simple",
-    "created_at": "2026-07-01T16:11:58Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188687,
-    "title": "DISABLED test_linear_block_compile_parity_forward (__main__.TestDropoutAlignRandomEager)",
-    "test_name": "TestDropoutAlignRandomEager.test_linear_block_compile_parity_forward",
-    "created_at": "2026-07-01T16:02:39Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188686,
-    "title": "DISABLED test_redispatch_nn_functional_conv_transpose3d_cuda_complex32 (__main__.TestTorchFunctionRedispatchOpsCUDA)",
-    "test_name": "TestTorchFunctionRedispatchOpsCUDA.test_redispatch_nn_functional_conv_transpose3d_cuda_complex32",
-    "created_at": "2026-07-01T16:02:30Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188684,
-    "title": "DISABLED test_redispatch_nn_functional_conv_transpose3d_cuda_bfloat16 (__main__.TestTorchFunctionRedispatchOpsCUDA)",
-    "test_name": "TestTorchFunctionRedispatchOpsCUDA.test_redispatch_nn_functional_conv_transpose3d_cuda_bfloat16",
-    "created_at": "2026-07-01T16:01:18Z",
     "platforms": [],
     "run_id": null,
     "job_id": null,
