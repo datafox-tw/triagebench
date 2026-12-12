@@ -1,5 +1,68 @@
 [
   {
+    "issue_number": 209347,
+    "title": "DISABLED test_peak_memory_foreach_Muon_xpu_float32 (__main__.TestOptimRenewedXPU)",
+    "test_name": "TestOptimRenewedXPU.test_peak_memory_foreach_Muon_xpu_float32",
+    "created_at": "2026-12-12T15:51:44Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 48968139400,
+    "job_id": 150619536836,
+    "state": "open"
+  },
+  {
+    "issue_number": 209183,
+    "title": "DISABLED test_grouped_gemm_strided_False_a_row_major_False_b_row_major_False_2d_3d_gemv_cpu_bfloat16 (__main__.TestGroupedMMCPU)",
+    "test_name": "TestGroupedMMCPU.test_grouped_gemm_strided_False_a_row_major_False_b_row_major_False_2d_3d_gemv_cpu_bfloat16",
+    "created_at": "2026-12-11T12:47:53Z",
+    "platforms": [
+      "linux"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 209158,
+    "title": "DISABLED test_out_warning_searchsorted_mps (__main__.TestCommonMPS)",
+    "test_name": "TestCommonMPS.test_out_warning_searchsorted_mps",
+    "created_at": "2026-12-11T06:54:20Z",
+    "platforms": [
+      "mac",
+      "macos"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 209157,
+    "title": "DISABLED test_save_load_nn_LinearCrossEntropyLoss_mps_float32 (__main__.TestModuleMPS)",
+    "test_name": "TestModuleMPS.test_save_load_nn_LinearCrossEntropyLoss_mps_float32",
+    "created_at": "2026-12-11T06:54:17Z",
+    "platforms": [
+      "mac",
+      "macos"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 209120,
+    "title": "DISABLED test_non_contiguous_tensors_nn_LinearCrossEntropyLoss_mps_float16 (__main__.TestModuleMPS)",
+    "test_name": "TestModuleMPS.test_non_contiguous_tensors_nn_LinearCrossEntropyLoss_mps_float16",
+    "created_at": "2026-12-11T00:58:32Z",
+    "platforms": [
+      "mac",
+      "macos"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 209043,
     "title": "DISABLED test_split_reduction_with_int64_size_xpu (__main__.GPUTests)",
     "test_name": "GPUTests.test_split_reduction_with_int64_size_xpu",
@@ -119,7 +182,7 @@
     ],
     "run_id": 47284765593,
     "job_id": 144888159871,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 208136,
@@ -131,7 +194,7 @@
     ],
     "run_id": 47284765593,
     "job_id": 144888159871,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 208135,
@@ -507,7 +570,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 206522,
@@ -1194,7 +1257,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204680,
@@ -1207,7 +1270,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204640,
@@ -1300,11 +1363,12 @@
     "test_name": "TestStreamsCUDA.test_event_record_after_input_mutation_non_escaping_no_error_via_stream_record_event_True_cuda",
     "created_at": "2026-11-11T00:49:10Z",
     "platforms": [
-      "linux"
+      "linux",
+      "rocm"
     ],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 204240,
@@ -1326,9 +1390,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 42748993065,
-    "job_id": 129616681613,
-    "state": "closed"
+    "run_id": 48968139400,
+    "job_id": 150619536870,
+    "state": "open"
   },
   {
     "issue_number": 204229,
@@ -1360,7 +1424,8 @@
     "test_name": "TestStreamsCUDA.test_event_record_after_input_mutation_non_escaping_no_error_via_stream_record_event_False_cuda",
     "created_at": "2026-11-10T06:42:57Z",
     "platforms": [
-      "rocm"
+      "rocm",
+      "linux"
     ],
     "run_id": null,
     "job_id": null,
@@ -5665,7 +5730,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 192316,
@@ -7192,55 +7257,5 @@
     "run_id": null,
     "job_id": null,
     "state": "open"
-  },
-  {
-    "issue_number": 188693,
-    "title": "DISABLED test_vjp_scalar_logging_tensor (__main__.TestAutogradFunctional)",
-    "test_name": "TestAutogradFunctional.test_vjp_scalar_logging_tensor",
-    "created_at": "2026-07-01T16:17:21Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188692,
-    "title": "DISABLED test_mkldnn_rnn_backward_gru_bias_shape (__main__.TestMetaKernelRegistrations)",
-    "test_name": "TestMetaKernelRegistrations.test_mkldnn_rnn_backward_gru_bias_shape",
-    "created_at": "2026-07-01T16:14:16Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188691,
-    "title": "DISABLED test_stream_invalid_device_index (__main__.TestCuda)",
-    "test_name": "TestCuda.test_stream_invalid_device_index",
-    "created_at": "2026-07-01T16:13:57Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188690,
-    "title": "DISABLED test_stream_invalid_device_index (__main__.TestCuda)",
-    "test_name": "TestCuda.test_stream_invalid_device_index",
-    "created_at": "2026-07-01T16:13:24Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188689,
-    "title": "DISABLED test_mkldnn_rnn_backward_gru_bias_shape (__main__.TestMetaKernelRegistrations)",
-    "test_name": "TestMetaKernelRegistrations.test_mkldnn_rnn_backward_gru_bias_shape",
-    "created_at": "2026-07-01T16:13:15Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
   }
 ]
