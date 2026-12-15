@@ -21,7 +21,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 209347,
@@ -280,7 +280,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207594,
@@ -364,7 +364,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 207436,
@@ -604,9 +604,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 45441497982,
-    "job_id": 138628572098,
-    "state": "closed"
+    "run_id": 49339939842,
+    "job_id": 151852195531,
+    "state": "open"
   },
   {
     "issue_number": 206263,
@@ -1453,7 +1453,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204184,
