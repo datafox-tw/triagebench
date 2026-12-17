@@ -1,5 +1,185 @@
 [
   {
+    "issue_number": 210033,
+    "title": "DISABLED test_side_stream_alloc_during_global_capture_use_cuda_host_register_True (__main__.TestHostMemPool)",
+    "test_name": "TestHostMemPool.test_side_stream_alloc_during_global_capture_use_cuda_host_register_True",
+    "created_at": "2026-12-17T06:43:25Z",
+    "platforms": [
+      "rocm"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 209992,
+    "title": "DISABLED test_side_stream_alloc_during_global_capture_use_cuda_host_register_False (__main__.TestHostMemPool)",
+    "test_name": "TestHostMemPool.test_side_stream_alloc_during_global_capture_use_cuda_host_register_False",
+    "created_at": "2026-12-17T00:47:50Z",
+    "platforms": [
+      "rocm"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 209985,
+    "title": "DISABLED test_row_reduction_output_precision_xpu (__main__.TestNativeMatmulRowReductionXPU)",
+    "test_name": "TestNativeMatmulRowReductionXPU.test_row_reduction_output_precision_xpu",
+    "created_at": "2026-12-16T22:23:48Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49851047598,
+    "job_id": 153629426388,
+    "state": "open"
+  },
+  {
+    "issue_number": 209984,
+    "title": "DISABLED test_matmul_output_precision_xpu (__main__.TestNativeMatmulRowReductionXPU)",
+    "test_name": "TestNativeMatmulRowReductionXPU.test_matmul_output_precision_xpu",
+    "created_at": "2026-12-16T22:23:44Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49851047598,
+    "job_id": 153629426388,
+    "state": "open"
+  },
+  {
+    "issue_number": 209983,
+    "title": "DISABLED test_benchmark_sub_kernels_captures_on_current_stream (__main__.MultiKernelTestOnlyCuda)",
+    "test_name": "MultiKernelTestOnlyCuda.test_benchmark_sub_kernels_captures_on_current_stream",
+    "created_at": "2026-12-16T22:23:41Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49851047598,
+    "job_id": 153629426388,
+    "state": "open"
+  },
+  {
+    "issue_number": 209920,
+    "title": "DISABLED test_dual_index_dtype_same_buffers_persistent_version_int32_xpu (__main__.TestInductorDynamicXPU)",
+    "test_name": "TestInductorDynamicXPU.test_dual_index_dtype_same_buffers_persistent_version_int32_xpu",
+    "created_at": "2026-12-16T14:41:27Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283311,
+    "state": "open"
+  },
+  {
+    "issue_number": 209919,
+    "title": "DISABLED test_dual_index_dtype_rebuild_fallback_xpu (__main__.TestInductorDynamicXPU)",
+    "test_name": "TestInductorDynamicXPU.test_dual_index_dtype_rebuild_fallback_xpu",
+    "created_at": "2026-12-16T14:41:24Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283311,
+    "state": "open"
+  },
+  {
+    "issue_number": 209918,
+    "title": "DISABLED test_dual_index_dtype_workspace_in_branch_cooperative_version_int32_xpu (__main__.TestInductorDynamicXPU)",
+    "test_name": "TestInductorDynamicXPU.test_dual_index_dtype_workspace_in_branch_cooperative_version_int32_xpu",
+    "created_at": "2026-12-16T14:41:20Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283292,
+    "state": "open"
+  },
+  {
+    "issue_number": 209917,
+    "title": "DISABLED test_dual_index_dtype_same_buffers_persistent_version_int64_xpu (__main__.TestInductorDynamicXPU)",
+    "test_name": "TestInductorDynamicXPU.test_dual_index_dtype_same_buffers_persistent_version_int64_xpu",
+    "created_at": "2026-12-16T14:41:16Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283292,
+    "state": "open"
+  },
+  {
+    "issue_number": 209916,
+    "title": "DISABLED test_dual_index_dtype_inplace_kept_in_registers_persistent_version_int64_xpu (__main__.TestInductorDynamicXPU)",
+    "test_name": "TestInductorDynamicXPU.test_dual_index_dtype_inplace_kept_in_registers_persistent_version_int64_xpu",
+    "created_at": "2026-12-16T14:41:13Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283292,
+    "state": "open"
+  },
+  {
+    "issue_number": 209915,
+    "title": "DISABLED test_dispatch_symbolic_meta_outplace_all_strides__to_dtype_rounded_xpu_float32 (__main__.TestMetaCudaRefXPU)",
+    "test_name": "TestMetaCudaRefXPU.test_dispatch_symbolic_meta_outplace_all_strides__to_dtype_rounded_xpu_float32",
+    "created_at": "2026-12-16T14:41:10Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283292,
+    "state": "open"
+  },
+  {
+    "issue_number": 209914,
+    "title": "DISABLED test_compare_cpu__to_dtype_rounded_xpu_float32 (__main__.TestCommonXPU)",
+    "test_name": "TestCommonXPU.test_compare_cpu__to_dtype_rounded_xpu_float32",
+    "created_at": "2026-12-16T14:41:06Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283227,
+    "state": "open"
+  },
+  {
+    "issue_number": 209913,
+    "title": "DISABLED test_dual_index_dtype_workspace_in_branch_cooperative_version_int64_xpu (__main__.TestInductorDynamicXPU)",
+    "test_name": "TestInductorDynamicXPU.test_dual_index_dtype_workspace_in_branch_cooperative_version_int64_xpu",
+    "created_at": "2026-12-16T14:41:03Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283205,
+    "state": "open"
+  },
+  {
+    "issue_number": 209912,
+    "title": "DISABLED test_dual_index_dtype_inplace_kept_in_registers_persistent_version_int32_xpu (__main__.TestInductorDynamicXPU)",
+    "test_name": "TestInductorDynamicXPU.test_dual_index_dtype_inplace_kept_in_registers_persistent_version_int32_xpu",
+    "created_at": "2026-12-16T14:41:00Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": 49747401649,
+    "job_id": 153263283205,
+    "state": "open"
+  },
+  {
+    "issue_number": 209851,
+    "title": "DISABLED test_comprehensive_nn_functional_max_pool3d_cuda_float16 (__main__.TestInductorOpInfoCUDA)",
+    "test_name": "TestInductorOpInfoCUDA.test_comprehensive_nn_functional_max_pool3d_cuda_float16",
+    "created_at": "2026-12-16T00:50:59Z",
+    "platforms": [
+      "inductor"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 209605,
     "title": "DISABLED test_mark_dynamic_with_hint_override_cuda (__main__.GPUTests)",
     "test_name": "GPUTests.test_mark_dynamic_with_hint_override_cuda",
@@ -519,9 +699,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 45968623055,
-    "job_id": 140414261952,
-    "state": "closed"
+    "run_id": 49851047598,
+    "job_id": 153629426348,
+    "state": "open"
   },
   {
     "issue_number": 206860,
@@ -1088,7 +1268,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205131,
@@ -1101,7 +1281,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205130,
@@ -1128,7 +1308,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205105,
@@ -1143,7 +1323,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205075,
@@ -2119,7 +2299,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 202394,
@@ -5670,7 +5850,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 193002,
@@ -5754,7 +5934,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
+    "state": "open"
   },
   {
     "issue_number": 192316,
@@ -7107,159 +7287,5 @@
     "run_id": 28559008301,
     "job_id": 84675503636,
     "state": "closed"
-  },
-  {
-    "issue_number": 188773,
-    "title": "DISABLED test_cow_inputs_accepted_by_override (__main__.TestBmmOuterProduct)",
-    "test_name": "TestBmmOuterProduct.test_cow_inputs_accepted_by_override",
-    "created_at": "2026-07-02T05:24:53Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28559008301,
-    "job_id": 84675503607,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188767,
-    "title": "DISABLED test_reconfigure_scale_down_up (__main__.GlooFaultToleranceTest)",
-    "test_name": "GlooFaultToleranceTest.test_reconfigure_scale_down_up",
-    "created_at": "2026-07-02T01:24:54Z",
-    "platforms": [
-      "rocm"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188740,
-    "title": "DISABLED test_linear_block_compile_parity_backward (__main__.TestDropoutAlignRandomEager)",
-    "test_name": "TestDropoutAlignRandomEager.test_linear_block_compile_parity_backward",
-    "created_at": "2026-07-01T22:03:33Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188717,
-    "title": "DISABLED test_main_loop_scaling_shape2_use_fast_accum_False_scaling_block_sizes2_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape2_use_fast_accum_False_scaling_block_sizes2_cuda",
-    "created_at": "2026-07-01T19:01:28Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188716,
-    "title": "DISABLED test_main_loop_scaling_shape2_use_fast_accum_False_scaling_block_sizes1_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape2_use_fast_accum_False_scaling_block_sizes1_cuda",
-    "created_at": "2026-07-01T19:01:27Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188715,
-    "title": "DISABLED test_main_loop_scaling_shape1_use_fast_accum_True_scaling_block_sizes2_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape1_use_fast_accum_True_scaling_block_sizes2_cuda",
-    "created_at": "2026-07-01T19:01:26Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188714,
-    "title": "DISABLED test_main_loop_scaling_shape1_use_fast_accum_True_scaling_block_sizes1_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape1_use_fast_accum_True_scaling_block_sizes1_cuda",
-    "created_at": "2026-07-01T19:01:25Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188713,
-    "title": "DISABLED test_main_loop_scaling_shape1_use_fast_accum_False_scaling_block_sizes2_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape1_use_fast_accum_False_scaling_block_sizes2_cuda",
-    "created_at": "2026-07-01T19:01:24Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188712,
-    "title": "DISABLED test_main_loop_scaling_shape1_use_fast_accum_False_scaling_block_sizes1_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape1_use_fast_accum_False_scaling_block_sizes1_cuda",
-    "created_at": "2026-07-01T19:01:24Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188711,
-    "title": "DISABLED test_main_loop_scaling_shape0_use_fast_accum_True_scaling_block_sizes2_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape0_use_fast_accum_True_scaling_block_sizes2_cuda",
-    "created_at": "2026-07-01T19:01:22Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188710,
-    "title": "DISABLED test_main_loop_scaling_shape0_use_fast_accum_True_scaling_block_sizes1_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape0_use_fast_accum_True_scaling_block_sizes1_cuda",
-    "created_at": "2026-07-01T19:01:22Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188709,
-    "title": "DISABLED test_main_loop_scaling_shape0_use_fast_accum_True_scaling_block_sizes0_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape0_use_fast_accum_True_scaling_block_sizes0_cuda",
-    "created_at": "2026-07-01T19:01:20Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188708,
-    "title": "DISABLED test_main_loop_scaling_shape0_use_fast_accum_False_scaling_block_sizes2_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape0_use_fast_accum_False_scaling_block_sizes2_cuda",
-    "created_at": "2026-07-01T19:01:20Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188707,
-    "title": "DISABLED test_main_loop_scaling_shape0_use_fast_accum_False_scaling_block_sizes1_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape0_use_fast_accum_False_scaling_block_sizes1_cuda",
-    "created_at": "2026-07-01T19:01:19Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
-  },
-  {
-    "issue_number": 188706,
-    "title": "DISABLED test_main_loop_scaling_shape0_use_fast_accum_False_scaling_block_sizes0_cuda (__main__.TestFP8LoweringCUDA)",
-    "test_name": "TestFP8LoweringCUDA.test_main_loop_scaling_shape0_use_fast_accum_False_scaling_block_sizes0_cuda",
-    "created_at": "2026-07-01T19:01:18Z",
-    "platforms": [],
-    "run_id": null,
-    "job_id": null,
-    "state": "open"
   }
 ]
