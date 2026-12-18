@@ -1,5 +1,77 @@
 [
   {
+    "issue_number": 210200,
+    "title": "DISABLED test_type_promotion_minimum_xpu (__main__.TestBinaryUfuncsDeviceXPU)",
+    "test_name": "TestBinaryUfuncsDeviceXPU.test_type_promotion_minimum_xpu",
+    "created_at": "2026-12-18T07:52:21Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 210199,
+    "title": "DISABLED test_type_promotion_min_binary_xpu (__main__.TestBinaryUfuncsDeviceXPU)",
+    "test_name": "TestBinaryUfuncsDeviceXPU.test_type_promotion_min_binary_xpu",
+    "created_at": "2026-12-18T07:52:12Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 210198,
+    "title": "DISABLED test_type_promotion_maximum_xpu (__main__.TestBinaryUfuncsDeviceXPU)",
+    "test_name": "TestBinaryUfuncsDeviceXPU.test_type_promotion_maximum_xpu",
+    "created_at": "2026-12-18T07:52:03Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 210197,
+    "title": "DISABLED test_type_promotion_max_binary_xpu (__main__.TestBinaryUfuncsDeviceXPU)",
+    "test_name": "TestBinaryUfuncsDeviceXPU.test_type_promotion_max_binary_xpu",
+    "created_at": "2026-12-18T07:51:55Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 210196,
+    "title": "DISABLED test_type_promotion_clamp_min_xpu (__main__.TestBinaryUfuncsDeviceXPU)",
+    "test_name": "TestBinaryUfuncsDeviceXPU.test_type_promotion_clamp_min_xpu",
+    "created_at": "2026-12-18T07:51:46Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
+    "issue_number": 210165,
+    "title": "DISABLED test_type_promotion_clamp_max_xpu (__main__.TestBinaryUfuncsDeviceXPU)",
+    "test_name": "TestBinaryUfuncsDeviceXPU.test_type_promotion_clamp_max_xpu",
+    "created_at": "2026-12-18T03:18:39Z",
+    "platforms": [
+      "xpu"
+    ],
+    "run_id": null,
+    "job_id": null,
+    "state": "open"
+  },
+  {
     "issue_number": 210033,
     "title": "DISABLED test_side_stream_alloc_during_global_capture_use_cuda_host_register_True (__main__.TestHostMemPool)",
     "test_name": "TestHostMemPool.test_side_stream_alloc_during_global_capture_use_cuda_host_register_True",
@@ -1062,7 +1134,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 205474,
@@ -1535,7 +1607,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204367,
@@ -1547,7 +1619,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204336,
@@ -1620,7 +1692,7 @@
     ],
     "run_id": null,
     "job_id": null,
-    "state": "open"
+    "state": "closed"
   },
   {
     "issue_number": 204185,
@@ -2132,9 +2204,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 41075276278,
-    "job_id": 124143500276,
-    "state": "closed"
+    "run_id": 50099869633,
+    "job_id": 154488535623,
+    "state": "open"
   },
   {
     "issue_number": 202797,
@@ -2564,9 +2636,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 39351961802,
-    "job_id": 118405173369,
-    "state": "closed"
+    "run_id": 50224009836,
+    "job_id": 154907762875,
+    "state": "open"
   },
   {
     "issue_number": 201542,
@@ -5595,9 +5667,9 @@
     "platforms": [
       "xpu"
     ],
-    "run_id": 32934123648,
-    "job_id": 98078013983,
-    "state": "closed"
+    "run_id": 50224009836,
+    "job_id": 154907762875,
+    "state": "open"
   },
   {
     "issue_number": 194860,
@@ -7212,80 +7284,6 @@
     "platforms": [],
     "run_id": null,
     "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188806,
-    "title": "DISABLED test_op_dtype_propagation_remainder_xpu_float64 (__main__.TestCaseXPU)",
-    "test_name": "TestCaseXPU.test_op_dtype_propagation_remainder_xpu_float64",
-    "created_at": "2026-07-02T14:32:17Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188798,
-    "title": "DISABLED test_linearize_jvp_fn (__main__.FuncTorchHigherOrderOpTestsWithCompiledAutograd)",
-    "test_name": "FuncTorchHigherOrderOpTestsWithCompiledAutograd.test_linearize_jvp_fn",
-    "created_at": "2026-07-02T13:15:29Z",
-    "platforms": [
-      "linux",
-      "rocm",
-      "slow"
-    ],
-    "run_id": null,
-    "job_id": null,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188777,
-    "title": "DISABLED test_op_dtype_propagation_signbit_xpu_float64 (__main__.TestCaseXPU)",
-    "test_name": "TestCaseXPU.test_op_dtype_propagation_signbit_xpu_float64",
-    "created_at": "2026-07-02T05:35:30Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28559008301,
-    "job_id": 84675503678,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188776,
-    "title": "DISABLED test_comprehensive_signbit_xpu_float64 (__main__.TestInductorOpInfoXPU)",
-    "test_name": "TestInductorOpInfoXPU.test_comprehensive_signbit_xpu_float64",
-    "created_at": "2026-07-02T05:33:27Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28559008301,
-    "job_id": 84675503678,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188775,
-    "title": "DISABLED test_comprehensive___rmod___xpu_float64 (__main__.TestInductorOpInfoXPU)",
-    "test_name": "TestInductorOpInfoXPU.test_comprehensive___rmod___xpu_float64",
-    "created_at": "2026-07-02T05:30:30Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28559008301,
-    "job_id": 84675503636,
-    "state": "closed"
-  },
-  {
-    "issue_number": 188774,
-    "title": "DISABLED test_comprehensive_remainder_xpu_float64 (__main__.TestInductorOpInfoXPU)",
-    "test_name": "TestInductorOpInfoXPU.test_comprehensive_remainder_xpu_float64",
-    "created_at": "2026-07-02T05:27:25Z",
-    "platforms": [
-      "xpu"
-    ],
-    "run_id": 28559008301,
-    "job_id": 84675503636,
     "state": "closed"
   }
 ]
